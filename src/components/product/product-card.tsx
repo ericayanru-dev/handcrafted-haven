@@ -49,7 +49,7 @@ export function ProductCard({
   const stockStatus = getStockStatus(product.stock);
 
   return (
-    <Card as="article" className={styles.card}>
+    <Card as="article" className={styles.card} padded={false}>
       {product.imageUrl ? (
         <img alt={product.title} className={styles.cardImage} src={product.imageUrl} />
       ) : (

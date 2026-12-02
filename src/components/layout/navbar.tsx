@@ -9,11 +9,9 @@ import styles from "./site-chrome.module.css";
 
 const navigationItems = [
   { href: "/marketplace", label: "Marketplace" },
+  { href: "/products", label: "Products" },
   { href: "/dashboard", label: "Dashboard" },
   { href: "/orders", label: "Orders" },
-  { href: "/#featured", label: "Featured" },
-  { href: "/#why", label: "Why Us" },
-  { href: "/#next", label: "Next Steps" },
 ];
 
 function isActivePath(pathname: string, href: string, hash: string) {

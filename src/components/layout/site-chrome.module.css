@@ -2,9 +2,9 @@
   position: sticky;
   top: 0;
   z-index: 20;
-  backdrop-filter: blur(18px);
-  background: rgba(247, 245, 242, 0.78);
-  border-bottom: 1px solid rgba(217, 221, 229, 0.8);
+  backdrop-filter: blur(16px);
+  background: rgba(247, 245, 239, 0.94);
+  border-bottom: 1px solid rgba(49, 69, 51, 0.09);
 }
 
 .headerInner {
@@ -12,7 +12,7 @@
   align-items: center;
   justify-content: space-between;
   gap: var(--space-4);
-  min-height: 4.75rem;
+  min-height: 5.25rem;
 }
 
 .brandLink {
@@ -21,34 +21,36 @@
   gap: 0.65rem;
   color: var(--text-primary);
   font-family: var(--font-heading), sans-serif;
-  font-size: 1.05rem;
-  font-weight: 700;
-  letter-spacing: 0.01em;
+  font-size: 1.18rem;
+  font-weight: 600;
+  letter-spacing: -0.025em;
 }
 
 .brandMark {
   display: inline-grid;
   place-items: center;
-  width: 2.2rem;
-  height: 2.2rem;
-  border-radius: 999px;
-  background: linear-gradient(135deg, var(--accent), #7fb9c7);
+  width: 2.35rem;
+  height: 2.35rem;
+  border-radius: 0.8rem 0.8rem 0.8rem 0.25rem;
+  background: var(--accent);
   color: #ffffff;
-  box-shadow: 0 10px 24px rgba(14, 116, 144, 0.2);
+  font-family: var(--font-heading), Georgia, serif;
+  box-shadow: 0 8px 18px rgba(49, 91, 67, 0.18);
 }
 
 .navDesktop {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: 0.15rem;
 }
 
 .navLink,
 .navLinkActive {
-  padding: 0.65rem 0.9rem;
+  padding: 0.62rem 0.78rem;
   border-radius: 999px;
   color: var(--text-secondary);
-  font-weight: 600;
+  font-size: 0.91rem;
+  font-weight: 500;
   white-space: nowrap;
   transition:
     background-color 0.2s ease,
@@ -58,11 +60,11 @@
 .navLink:hover,
 .navLinkActive {
   color: var(--text-primary);
-  background: rgba(255, 255, 255, 0.72);
+  background: rgba(255, 255, 255, 0.64);
 }
 
 .navLinkActive {
-  border: 1px solid rgba(14, 116, 144, 0.2);
+  color: var(--accent);
 }
 
 .navLink:focus-visible,
@@ -73,7 +75,7 @@
 .footerLink:focus-visible,
 .userPill:focus-visible,
 .cartIcon:focus-visible {
-  outline: 3px solid rgba(14, 116, 144, 0.45);
+  outline: 3px solid rgba(49, 91, 67, 0.38);
   outline-offset: 2px;
 }
 
@@ -100,8 +102,8 @@
   width: 2.75rem;
   height: 2.75rem;
   border: 1px solid var(--border);
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.85);
+  border-radius: 0.8rem;
+  background: var(--surface);
   color: var(--text-primary);
   cursor: pointer;
 }
@@ -137,7 +139,7 @@
   padding: var(--space-3);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
-  background: rgba(255, 255, 255, 0.92);
+  background: var(--surface);
   box-shadow: var(--shadow-card);
 }
 
@@ -152,12 +154,12 @@
   padding: 0.8rem 0.9rem;
   border-radius: 0.9rem;
   color: var(--accent);
-  background: rgba(14, 116, 144, 0.1);
+  background: rgba(49, 91, 67, 0.09);
   font-weight: 700;
 }
 
 .mobileNavLink:hover {
-  background: rgba(14, 116, 144, 0.08);
+  background: rgba(49, 91, 67, 0.07);
 }
 
 .mobileNavFooter {
@@ -185,9 +187,8 @@
 
 .footer {
   margin-top: auto;
-  padding: var(--space-8) 0 var(--space-6);
-  border-top: 1px solid rgba(217, 221, 229, 0.8);
-  background: rgba(247, 245, 242, 0.75);
+  padding: 3.5rem 0;
+  background: #263f30;
 }
 
 .footerInner {
@@ -200,8 +201,14 @@
 .footerText {
   display: grid;
   gap: 0.3rem;
-  color: var(--text-secondary);
+  color: rgba(255, 254, 250, 0.65);
   font-size: 0.95rem;
+}
+
+.footerText p:first-child {
+  color: #fffefa;
+  font-family: var(--font-heading), Georgia, serif;
+  font-size: 1.45rem;
 }
 
 .footerLinks {
@@ -212,12 +219,13 @@
 }
 
 .footerLink {
-  color: var(--text-secondary);
-  font-weight: 600;
+  color: rgba(255, 254, 250, 0.8);
+  font-size: 0.92rem;
+  font-weight: 500;
 }
 
 .footerLink:hover {
-  color: var(--accent);
+  color: #e4c4a4;
 }
 
 @media (max-width: 900px) {

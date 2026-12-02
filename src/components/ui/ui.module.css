@@ -61,6 +61,7 @@
 .buttonPrimary {
   background: var(--accent);
   color: #ffffff;
+  box-shadow: 0 5px 13px rgba(49, 91, 67, 0.16);
 }
 
 .buttonPrimary:hover:not(:disabled) {
@@ -68,13 +69,14 @@
 }
 
 .buttonSecondary {
-  background: transparent;
+  background: rgba(255, 254, 250, 0.78);
   border-color: var(--border);
   color: var(--text-primary);
 }
 
 .buttonSecondary:hover:not(:disabled) {
-  background: #eef2f7;
+  background: #f0ede4;
+  border-color: var(--border-strong);
 }
 
 .buttonGhost {
@@ -83,24 +85,24 @@
 }
 
 .buttonGhost:hover:not(:disabled) {
-  background: rgba(14, 116, 144, 0.08);
+  background: rgba(49, 91, 67, 0.08);
 }
 
 .buttonSm {
-  min-height: 2.25rem;
+  min-height: 2.4rem;
   padding: 0.45rem 0.9rem;
   font-size: 0.92rem;
 }
 
 .buttonMd {
-  min-height: 2.75rem;
+  min-height: 2.9rem;
   padding: 0.65rem 1.15rem;
   font-size: 0.98rem;
 }
 
 .buttonLg {
-  min-height: 3.25rem;
-  padding: 0.85rem 1.4rem;
+  min-height: 3.4rem;
+  padding: 0.9rem 1.35rem;
   font-size: 1.02rem;
 }
 

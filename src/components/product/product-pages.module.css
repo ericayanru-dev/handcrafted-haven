@@ -1,10 +1,10 @@
 .page {
-  padding: var(--space-8) 0;
+  padding: clamp(2.5rem, 5vw, 4.5rem) 0;
 }
 
 .section {
   display: grid;
-  gap: var(--space-5);
+  gap: 1.75rem;
 }
 
 .header {
@@ -15,18 +15,20 @@
 }
 
 .eyebrow {
-  color: var(--accent);
-  font-size: 0.9rem;
+  color: #9a6348;
+  font-size: 0.76rem;
   font-weight: 700;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
 }
 
 .title {
   color: var(--text-primary);
   font-family: var(--font-heading), sans-serif;
-  font-size: clamp(1.7rem, 3.2vw, 2.4rem);
-  line-height: 1.1;
+  font-size: clamp(2.3rem, 4vw, 3.5rem);
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  line-height: 1.08;
 }
 
 .lead {
@@ -38,7 +40,7 @@
 .toolbar {
   display: grid;
   grid-template-columns: 2fr 1fr 1fr;
-  gap: var(--space-3);
+  gap: 0.75rem;
 }
 
 .field,
@@ -69,45 +71,61 @@
 .listGrid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
-  gap: var(--space-4);
+  gap: 1.25rem;
 }
 
 .card {
   display: grid;
-  gap: var(--space-3);
+  grid-template-rows: auto auto 1fr auto auto auto auto;
+  gap: 0.7rem;
   height: 100%;
+  overflow: hidden;
+  border-color: rgba(57, 67, 52, 0.09);
+  border-radius: 1.1rem;
+  box-shadow: 0 10px 28px rgba(43, 53, 43, 0.045);
+  transition:
+    box-shadow 180ms ease,
+    transform 180ms ease;
+}
+
+.card:hover {
+  box-shadow: var(--shadow-card);
+  transform: translateY(-3px);
 }
 
 .cardImage {
   width: 100%;
   aspect-ratio: 4 / 3;
-  border-radius: var(--radius-md);
-  background: linear-gradient(130deg, #edf5f7, #f5f0e8);
+  background: linear-gradient(130deg, #e6e2d6, #d9c8ac);
   object-fit: cover;
 }
 
 .cardHeader {
   display: grid;
   gap: 0.25rem;
+  padding-inline: 1.2rem;
 }
 
 .cardCategory {
-  color: var(--accent);
-  font-size: 0.8rem;
+  color: #9a6348;
+  font-size: 0.7rem;
   font-weight: 700;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
 }
 
 .cardTitle {
   color: var(--text-primary);
   font-family: var(--font-heading), sans-serif;
-  font-size: 1.08rem;
+  font-size: 1.3rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
 }
 
 .cardText {
   color: var(--text-secondary);
   line-height: 1.55;
+  padding-inline: 1.2rem;
 }
 
 .cardMeta {
@@ -117,6 +135,7 @@
   gap: var(--space-2);
   color: var(--text-secondary);
   font-size: 0.92rem;
+  padding-inline: 1.2rem;
 }
 
 .stockBadge {
@@ -129,6 +148,7 @@
   font-weight: 700;
   letter-spacing: 0.03em;
   text-transform: uppercase;
+  margin-inline: 1.2rem;
 }
 
 .stockBadgeHealthy {
@@ -156,6 +176,7 @@
   display: flex;
   flex-wrap: wrap;
   gap: var(--space-2);
+  padding: 0.25rem 1.2rem 1.2rem;
 }
 
 .cardActionsStack {
@@ -168,6 +189,10 @@
   gap: 0.35rem;
   color: var(--text-secondary);
   font-size: 0.92rem;
+}
+
+.hint {
+  padding-inline: 1.2rem;
 }
 
 .status {
